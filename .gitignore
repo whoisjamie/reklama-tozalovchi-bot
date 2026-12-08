@@ -1,0 +1,90 @@
+# ── Environment ──────────────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+.eggs/
+*.so
+MANIFEST
+
+# ── Virtual Environments ────────────────────────────────────
+venv/
+.venv/
+virtualenv/
+env/
+
+# ── Testing ─────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage/
+coverage.xml
+*.cover
+*.py,cover
+.tox/
+.mypy_cache/
+.hypothesis/
+
+# ── Linting & Formatting ────────────────────────────────────
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# ── IDE & Editor ────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+.vs/
+.ensime/
+.history/
+.ensime_cache/
+
+# ── OS ──────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE_BIN/
+
+# ── Docker ──────────────────────────────────────────────────
+pgdata/
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+/logs/
+
+# ── Node / Web UI ───────────────────────────────────────────
+node_modules/
+web/node_modules/
+web/dist/
+
+# ── Misc ────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.temp
+.cache/
